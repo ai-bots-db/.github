@@ -20,15 +20,17 @@ Block AI training, keep AI search, and catch fake bots.
 
 ### 🧰 Projects
 
-| Project | What it is |
-|---|---|
-| [**ai-bots-db**](https://github.com/ai-bots-db/ai-bots-db) | The database: every AI crawler, fetcher and agent with its user-agent, official IP ranges, purpose and company. Includes robots.txt and configs for nginx, Apache, Caddy, Cloudflare, HAProxy, lighttpd, IIS and Varnish. |
+| | Project | What it is |
+|---|---|---|
+| 📚 | [**AI&nbsp;Bots&nbsp;DB**](https://github.com/ai-bots-db/ai-bots-db) | The database: every AI crawler, fetcher and agent with its user-agent, official IP ranges, purpose and company. Includes robots.txt and configs for nginx, Apache, Caddy, Cloudflare, HAProxy, lighttpd, IIS and Varnish. |
+| 🛡️ | [**AI&nbsp;Bot&nbsp;Guard**](https://github.com/ai-bot-guard/ai-bot-guard) | Middleware built on this data: blocks, allows or rate-limits AI bots, and catches fakes. Express, Hono, Next.js, Cloudflare Workers, Deno and Bun. |
 
 ### 🚀 Use it in one minute
 
 | You use | Get it |
 |---|---|
 | Any website | Copy [`robots.txt`](https://github.com/ai-bots-db/ai-bots-db/blob/main/dist/robots.txt), or a [server config](https://github.com/ai-bots-db/ai-bots-db#block-ai-bots-in-60-seconds) |
+| A web app (Express, Next.js, Hono, Workers…) | `npm install ai-bot-guard`: [one line of middleware](https://github.com/ai-bot-guard/ai-bot-guard#quick-start) |
 | Any language | [`bots.json`](https://github.com/ai-bots-db/ai-bots-db/blob/main/dist/bots.json) · [`bots.csv`](https://github.com/ai-bots-db/ai-bots-db/blob/main/dist/bots.csv) · [`ip-ranges.json`](https://github.com/ai-bots-db/ai-bots-db/blob/main/dist/ip-ranges.json) |
 | JavaScript / TypeScript | `npm install ai-bots-db` |
 | Python | `pip install ai-bots-db` |
