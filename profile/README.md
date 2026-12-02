@@ -14,6 +14,8 @@ Block AI training, keep AI search, and catch fake bots.
 
 **175+ bots** · **95 companies** · **official IP ranges** · **updated daily**
 
+🌐 **[aibotsdb.com](https://aibotsdb.com)** · [GitHub](https://github.com/ai-bots-db/ai-bots-db) · [npm](https://www.npmjs.com/package/ai-bots-db)
+
 </div>
 
 ### 🧰 Projects
