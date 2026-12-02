@@ -7,10 +7,10 @@
 
 ## AI Bots DB
 
-**Every AI bot on the web, in one open list.**
+**Open database of AI crawlers & bots**
 
-Free and community-built. See who runs each bot and what it wants.<br>
-Block AI training, keep AI search, and catch fake bots.
+Free, open database of AI crawlers and bots like GPTBot, ClaudeBot and PerplexityBot.<br>
+See who runs each one, how to block it, and catch fake bots.
 
 **175+ bots** · **95 companies** · **official IP ranges** · **updated daily**
 
@@ -49,6 +49,6 @@ Everyone who adds or verifies a bot is credited in the data and on the leaderboa
 
 ### 💖 Support
 
-AI Bots DB is free and always will be. ⭐ [Star the repo](https://github.com/ai-bots-db/ai-bots-db) to follow new bots, or [become a sponsor](https://github.com/ai-bots-db/ai-bots-db#-sponsors) to keep the data accurate.
+AI Bots DB is free and always will be. ⭐ [Star the repo](https://github.com/ai-bots-db/ai-bots-db) to follow new bots, or [become a sponsor](https://aibotsdb.com/sponsors) to keep the data accurate.
 
 <sub>Data: CC0 · Code: MIT · Not affiliated with any of the companies listed.</sub>
